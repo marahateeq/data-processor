@@ -6,9 +6,9 @@ pipeline {
 
     environment {
         APP_NAME = 'data-processor'
-        GIT_URL = 'https://github.com/example/data-processor.git'
+        GIT_URL = 'https://github.com/marahateeq/data-processor.git'
         BRANCH_NAME = "${env.BRANCH_NAME ?: 'main'}"
-        NOTIFICATION_EMAIL = 'dev-team@example.com'
+        NOTIFICATION_EMAIL = 'yuseffathi@gmail.com,marahateeq@gmail.com'
         BUILD_ARTIFACTS_PATH = '/opt/build-artifacts'
     }
 
